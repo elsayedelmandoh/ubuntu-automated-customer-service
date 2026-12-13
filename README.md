@@ -69,7 +69,16 @@ Training loss per step and its 25-step mean, with held-out cross-entropy measure
 
 ### Sample replies
 
-Six replies were sampled from held-out dialogues. Some answer the question that was asked; at least one is wrong, proposing `dpkg-rebase` as the fix for a broken apt install. The wrong replies are kept in this note rather than dropped.
+Six replies sampled from held-out dialogues the model never trained on (temperature 0.8, top-p 0.9; the prompt is the last 100 tokens of the dialogue). Some answer the question; some are wrong, and the wrong ones are kept.
+
+| context (tail) | the real reply in the corpus | the model's reply |
+| --- | --- | --- |
+| god knows something on an intel mobo shall i unpack? unpack? unscrew the box and investigate, or somehow or other determine the nature of the beast ;) ? sorry? | ah. probably not necessary. see nalioth's comment. | just wait for me to come back |
+| how to change the "system font" that's used? are you on gnome or kde? gnome but really, trying to get this working for openbox goto System > Preferences > Font | thank you will this "carry over" if i use open box? i get the impression that open box somehow runs on gnome..... or som | s (in KDE I can't find it in my config files. gtk+ seems pretty good) |
+| hi all how to uninstall GAIM? aptitude uninstall gaim | thanks a lot | , then go into your terminal and run: sudo nano /etc/apt.d/* then you should be able get the latest version from http:// |
+| idnt work What didn't work? im sorry for some reason my nickname was guys you told me to do make modules && and then make modules_install i still get that error | Hmmmm. Join #linux, they'll be able to help you there. | , how should I fix it ? just give the build options on your computer |
+| . else compile your self.. 1.0.9 is beta requires alot of work to update alsa kernel recompile and stuff you have to update the kernel drivers with a alsa patch | softimage man! an important software for 3d animation! | so that can be done before running it... no need, just add some new kernels .. ahaha I got an error |
+| in /usr/share/doc I don't have a /boot/grub dir at all! its supppsed to be in /boot/grub for sure u sure u hv grub installed? maybe ur using lilo? or NTLDR? hmm | I can see contents in /boot, but there's no grub dir | , it's not just that i can use gnome as well but also gedit and dpkg-rebase is the one you should try |
 
 ### What it does not show
 
