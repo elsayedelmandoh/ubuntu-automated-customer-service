@@ -1,5 +1,8 @@
 # Ubuntu Automated Customer Service
 
+> **Model on Hugging Face:** [elsayedelmandoh/distilgpt2-ubuntu-dialogues](https://huggingface.co/elsayedelmandoh/distilgpt2-ubuntu-dialogues) - the distilgpt2 fine-tune on this corpus, with the held-out perplexity before and after training.
+
+
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Data Acquisition and Preprocessing](#data-acquisition-and-preprocessing)
