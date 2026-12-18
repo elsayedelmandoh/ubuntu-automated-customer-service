@@ -84,6 +84,8 @@ Six replies sampled from held-out dialogues the model never trained on (temperat
 
 The run is 749 steps, about 4.7% of one pass over the training rows, on one CPU core. The held-out points are 24 measurements on the 1,371 rows kept out of training, not a benchmark against other models. No human evaluation of the replies was done.
 
+Kaggle notebook: https://www.kaggle.com/code/elsayedelmandoh/ubuntu-support-dialogue-gpt2-finetune-perplexity - held-out perplexity of distilgpt2 before and after a 400-step fine-tune on the Ubuntu Dialogue Corpus, run on Kaggle.
+
 ## Contributing
 
 Contributions are welcome! If you have suggestions, improvements, or additional content to contribute, feel free to open issues, submit pull requests, or provide feedback. 
