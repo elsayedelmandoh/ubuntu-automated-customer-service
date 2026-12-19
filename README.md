@@ -1,5 +1,7 @@
 # Ubuntu Automated Customer Service
 
+Weights & Biases: [ubuntu-support-dialogue-gpt2-finetune-perplexity](https://forge.coreweave.com/wandb/elsayedelmandoh7/ubuntu-support-dialogue-gpt2-finetune-perplexity) - the logged run.
+
 > **Model on Hugging Face:** [elsayedelmandoh/distilgpt2-ubuntu-dialogues](https://huggingface.co/elsayedelmandoh/distilgpt2-ubuntu-dialogues) - the distilgpt2 fine-tune on this corpus, with the held-out perplexity before and after training.
 
 
