@@ -1,7 +1,5 @@
 # Ubuntu Automated Customer Service
 
-Weights & Biases: [ubuntu-support-dialogue-gpt2-finetune-perplexity](https://forge.coreweave.com/wandb/elsayedelmandoh7/ubuntu-support-dialogue-gpt2-finetune-perplexity) - the logged run.
-
 > **Model on Hugging Face:** [elsayedelmandoh/distilgpt2-ubuntu-dialogues](https://huggingface.co/elsayedelmandoh/distilgpt2-ubuntu-dialogues) - the distilgpt2 fine-tune on this corpus, with the held-out perplexity before and after training.
 
 
@@ -14,8 +12,9 @@ Weights & Biases: [ubuntu-support-dialogue-gpt2-finetune-perplexity](https://for
 6. [Evaluation and Testing](#evaluation-and-testing)
 7. [Iteration and Improvement](#iteration-and-improvement)
 8. [Fine-Tuning GPT-2](#fine-tuning-gpt-2)
-9. [Contributing](#contributing)
-10. [Author](#author)
+9. [Results: a shortened LoRA fine-tune of GPT-2 small](#results-a-shortened-lora-fine-tune-of-gpt-2-small)
+10. [Contributing](#contributing)
+11. [Author](#author)
 
 ## Introduction
 This repository contains an implementation of a Transformer-based model and fine-tuned GPT-2 for an automated customer service chatbot using the Ubuntu Dialogue Corpus. The Transformer notebook includes data preprocessing with NLTK, model architecture design, and training using TensorFlow, while the GPT-2 notebook emphasizes data preparation, fine-tuning, and saving the enhanced model using Transformers for improved conversational performance.
@@ -90,6 +89,8 @@ Six replies sampled from held-out dialogues the model never trained on (temperat
 The run is 749 steps, about 4.7% of one pass over the training rows, on one CPU core. The held-out points are 24 measurements on the 1,371 rows kept out of training, not a benchmark against other models. No human evaluation of the replies was done.
 
 Kaggle notebook: https://www.kaggle.com/code/elsayedelmandoh/ubuntu-support-dialogue-gpt2-finetune-perplexity - held-out perplexity of distilgpt2 before and after a 400-step fine-tune on the Ubuntu Dialogue Corpus, run on Kaggle.
+
+Weights & Biases: [ubuntu-support-dialogue-gpt2-finetune-perplexity](https://forge.coreweave.com/wandb/elsayedelmandoh7/ubuntu-support-dialogue-gpt2-finetune-perplexity) - the logged run.
 
 ## Contributing
 
